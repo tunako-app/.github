@@ -1,13 +1,13 @@
 [![Tunako](https://raw.githubusercontent.com/tunako-app/.github/main/profile/banner.png)](https://tunako-app.github.io/landing/)
 
-Fifteen business apps (chat, mail, CRM, documents, files, notes, tasks, forms, HR, expenses, e-signature, passwords, sign-in, a start page and an AI chat) with one account, one look, and links between them instead of copies. Designed in the open by the team behind [Invoicerr](https://invoicerr.app).
+Sixteen business apps (chat, mail, CRM, documents, files, notes, tasks, forms, HR, expenses, e-signature, passwords, sign-in, company computers, a start page and an AI chat) with one account, one look, and links between them instead of copies. Designed in the open by the team behind [Invoicerr](https://invoicerr.app).
 
 [Website](https://tunako-app.github.io/landing/) · [Brand](https://github.com/tunako-app/brand) · [Invoicerr](https://invoicerr.app)
 
 > [!NOTE]
 > Nothing to install yet: the apps are in design. Each repository says what its app will do.
 
-## The fifteen apps
+## The sixteen apps
 
 | | App | Family | What it is | Meant to replace |
 | --- | --- | --- | --- | --- |
@@ -25,6 +25,7 @@ Fifteen business apps (chat, mail, CRM, documents, files, notes, tasks, forms, H
 | <img src="https://raw.githubusercontent.com/tunako-app/people/main/.github/assets/icon.svg" width="28" height="28" alt=""> | [Tunako People](https://github.com/tunako-app/people) | Run | Simple HR. | HR tools |
 | <img src="https://raw.githubusercontent.com/tunako-app/vault/main/.github/assets/icon.svg" width="28" height="28" alt=""> | [Tunako Vault](https://github.com/tunako-app/vault) | Run | A password manager for teams. | 1Password, Bitwarden |
 | <img src="https://raw.githubusercontent.com/tunako-app/id/main/.github/assets/icon.svg" width="28" height="28" alt=""> | [Tunako ID](https://github.com/tunako-app/id) | Run | One account for every app. | Entra ID, Okta |
+| <img src="https://raw.githubusercontent.com/tunako-app/devices/main/.github/assets/icon.svg" width="28" height="28" alt=""> | [Tunako Devices](https://github.com/tunako-app/devices) | Run | Company computers, set up and signed in with Tunako ID. | Active Directory, Microsoft Intune, Jamf |
 | <img src="https://raw.githubusercontent.com/tunako-app/sign/main/.github/assets/icon.svg" width="28" height="28" alt=""> | [Tunako Sign](https://github.com/tunako-app/sign) | Run | Electronic signature of documents. | DocuSign, Adobe Acrobat Sign, Yousign |
 
 ## How they fit together
